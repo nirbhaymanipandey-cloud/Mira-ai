@@ -1,0 +1,6 @@
+{
+  "name": "Mira AI",
+  "description": "Hindi personal voice assistant with hands-free 'Hey Mira' wake-word detection, voice commands, quick WhatsApp messaging, and Gemini launch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

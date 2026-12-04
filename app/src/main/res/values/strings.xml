@@ -1,0 +1,107 @@
+<resources>
+    <string name="app_name">Mira AI</string>
+    <string name="app_brand_title">MIRA AI</string>
+    <string name="app_subtitle">हिंदी Personal Voice Assistant</string>
+
+    <!-- Status & Speech -->
+    <string name="status_welcome">नमस्ते! माइक बटन दबाकर बोलें या \"Hey Mira\" कहें।</string>
+    <string name="status_preparing_mic">माइक तैयार हो रहा है…</string>
+    <string name="status_listening">MIRA सुन रही है… बोलिए</string>
+    <string name="status_you_said">आपने कहा: %1$s</string>
+    <string name="status_nothing_heard">कुछ सुनाई नहीं दिया।</string>
+    <string name="status_permission_granted">माइक की अनुमति मिल गई। अब बोलकर कमांड दें।</string>
+    <string name="status_permission_required">वॉइस कमांड के लिए माइक की अनुमति ज़रूरी है।</string>
+    <string name="status_recognizer_unavailable">इस फोन में speech recognition उपलब्ध नहीं है।</string>
+    <string name="status_error_no_match">आवाज़ सुनाई नहीं दी। कृपया फिर कोशिश करें।</string>
+    <string name="status_error_permission">माइक की अनुमति आवश्यक है।</string>
+    <string name="status_error_network">इंटरनेट कनेक्शन जाँचें।</string>
+    <string name="status_error_generic">आवाज़ समझ नहीं आई। फिर कोशिश करें।</string>
+    <string name="status_no_app_available">यह कार्य करने के लिए फोन में सही ऐप उपलब्ध नहीं है।</string>
+
+    <!-- Actions -->
+    <string name="action_listen_start">बोलकर कमांड दें</string>
+    <string name="action_listen_stop">सुनना बंद करें</string>
+    <string name="action_open_gemini">Gemini AI बातचीत खोलें</string>
+    <string name="action_open_gemini_subtitle">विस्तृत सवालों और बातचीत के लिए</string>
+    <string name="action_send_whatsapp">WhatsApp संदेश भेजें</string>
+    <string name="action_dial_number">कॉल डायल करें</string>
+    <string name="action_open_settings">फोन की सेटिंग खोलें</string>
+    <string name="action_wifi_settings">Wi-Fi</string>
+    <string name="action_bluetooth_settings">Bluetooth</string>
+    <string name="action_tell_time">समय बताएं</string>
+    <string name="action_run_command">चलाएँ</string>
+    <string name="action_type_command_placeholder">यहाँ हिंदी या English कमांड लिखें…</string>
+
+    <!-- Wake Word Service -->
+    <string name="wake_word_section_title">हैंड्स-फ्री वेक वर्ड (Background)</string>
+    <string name="wake_word_subtitle">बिना बटन दबाए \"Hey Mira\" या \"हे मीरा\" बोलें</string>
+    <string name="wake_word_status_off">बंद है — चालू करने के लिए स्विच दबाएँ</string>
+    <string name="wake_word_status_monitoring">AudioRecord सक्रिय: \"%1$s\" का इंतज़ार…</string>
+    <string name="wake_word_status_verifying">आवाज़ मिली — वेक वर्ड जाँचा जा रहा है…</string>
+    <string name="wake_word_status_triggered">वेक वर्ड पहचाना गया! कमांड सुन रही हूँ…</string>
+    <string name="wake_word_status_paused">कमांड सुनने के लिए अस्थायी रूप से रुका</string>
+    <string name="wake_word_status_error">ऑडियो कैप्चर शुरू नहीं हो सका</string>
+    <string name="wake_word_sensitivity_label">माइक संवेदनशीलता</string>
+    <string name="wake_word_sensitivity_low">कम</string>
+    <string name="wake_word_sensitivity_medium">मध्यम</string>
+    <string name="wake_word_sensitivity_high">उच्च</string>
+    <string name="wake_word_phrase_label">वेक फ्रेज़</string>
+    <string name="wake_word_phrase_hey_mira">Hey Mira / हे मीरा</string>
+    <string name="wake_word_phrase_ok_mira">OK Mira / मीरा</string>
+    <string name="wake_word_ack_speech">जी, बोलिए!</string>
+
+    <!-- Notification -->
+    <string name="wake_notification_channel_name">Mira AI वेक वर्ड सेवा</string>
+    <string name="wake_notification_channel_desc">हैंड्स-फ्री \"Hey Mira\" आवाज़ सुनने के लिए बैकग्राउंड माइक्रोफ़ोन सेवा</string>
+    <string name="wake_notification_title">Mira AI हैंड्स-फ्री सक्रिय है</string>
+    <string name="wake_notification_text">\"Hey Mira\" या \"हे मीरा\" बोलकर कमांड दें</string>
+    <string name="wake_notification_stop">बंद करें</string>
+
+    <!-- WhatsApp Section -->
+    <string name="whatsapp_section_title">WhatsApp त्वरित संदेश</string>
+    <string name="whatsapp_phone_label">WhatsApp नंबर</string>
+    <string name="whatsapp_phone_hint">जैसे 9876543210 या 9198…</string>
+    <string name="whatsapp_message_label">संदेश</string>
+    <string name="whatsapp_message_hint">WhatsApp संदेश यहाँ लिखें</string>
+    <string name="whatsapp_invalid_input">कृपया सही नंबर और संदेश भरें।</string>
+    <string name="whatsapp_ready_speech">संदेश तैयार है। WhatsApp में जाँचकर Send दबाएँ।</string>
+
+    <!-- Quick Controls & Examples -->
+    <string name="quick_controls_title">त्वरित नियंत्रण</string>
+    <string name="examples_section_title">उदाहरण कमांड (टैप कर आज़माएँ)</string>
+    <string name="recent_commands_title">हाल के कमांड</string>
+    <string name="example_cmd_youtube">YouTube पर भजन खोजो</string>
+    <string name="example_cmd_google">Google पर संस्कृत सर्च करो</string>
+    <string name="example_cmd_bluetooth">Bluetooth सेटिंग खोलो</string>
+    <string name="example_cmd_time">समय बताओ</string>
+    <string name="example_cmd_alarm">शाम 7 बजे अलार्म लगाओ</string>
+    <string name="example_cmd_call">9876543210 पर कॉल करो</string>
+
+    <!-- Spoken Responses -->
+    <string name="speech_opening_gemini">Gemini AI खोल रही हूँ।</string>
+    <string name="speech_searching_youtube">YouTube पर खोज रही हूँ।</string>
+    <string name="speech_playing_youtube">YouTube पर चला रही हूँ।</string>
+    <string name="speech_searching_google">Google पर खोज रही हूँ।</string>
+    <string name="speech_opening_whatsapp">WhatsApp खोल रही हूँ।</string>
+    <string name="speech_opening_bluetooth">Bluetooth सेटिंग खोल रही हूँ।</string>
+    <string name="speech_opening_wifi">Wi-Fi सेटिंग खोल रही हूँ।</string>
+    <string name="speech_opening_settings">सेटिंग खोल रही हूँ।</string>
+    <string name="speech_setting_alarm">घड़ी ऐप में अलार्म सेट कर रही हूँ।</string>
+    <string name="speech_alarm_help">समय संख्या में बोलें, जैसे 7 बजे अलार्म।</string>
+    <string name="speech_current_time">अभी समय है %1$s</string>
+    <string name="speech_opening_dialer">डायलर खोल रही हूँ। कॉल करने से पहले नंबर जाँचें।</string>
+    <string name="speech_call_help">नंबर बोलें या WhatsApp वाले नंबर बॉक्स में भरें।</string>
+    <string name="speech_fallback">मैंने आपकी बात सुनी। उन्नत जवाब के लिए Gemini बटन दबाएँ।</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_mira_aura_backdrop">Mira AI acoustic soundwave studio backdrop</string>
+    <string name="cd_microphone_button">Voice command microphone toggle</string>
+    <string name="cd_wake_word_switch">Toggle hands-free Hey Mira wake-word service</string>
+    <string name="cd_gemini_icon">Open Gemini AI conversation</string>
+    <string name="cd_whatsapp_icon">Send WhatsApp quick message</string>
+    <string name="cd_call_icon">Dial phone number</string>
+    <string name="cd_settings_icon">Open phone settings</string>
+    <string name="cd_send_text_command">Run typed voice command</string>
+    <string name="cd_replay_command">Replay command</string>
+    <string name="cd_clear_history">Clear recent commands</string>
+</resources>
